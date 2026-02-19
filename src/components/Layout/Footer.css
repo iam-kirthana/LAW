@@ -1,0 +1,516 @@
+/* Footer Main */
+.footer {
+    background: linear-gradient(135deg, var(--color-surface) 0%, rgba(255, 112, 112, 0.05) 100%);
+    border-top: 1px solid var(--color-border);
+    margin-top: auto;
+}
+
+.footer-main {
+    padding: var(--spacing-xl) 0;
+}
+
+/* Footer Grid */
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: var(--spacing-xl);
+}
+
+/* Brand Section */
+.footer-brand {
+    max-width: 320px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    margin-bottom: var(--spacing-md);
+    transition: transform 0.3s ease;
+}
+
+.footer-logo:hover {
+    transform: scale(1.02);
+}
+
+.footer-logo-icon {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.footer-logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-main {
+    font-size: 1.1rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #ffffff 0%, var(--color-primary-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.logo-sub {
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+}
+
+.footer-tagline {
+    color: var(--color-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.footer-description {
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: var(--spacing-lg);
+}
+
+/* Social Buttons */
+.social-buttons {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.social-btn {
+    width: 45px;
+    height: 45px;
+    background: var(--color-bg);
+    border: 2px solid var(--color-border);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.social-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--social-color);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.social-btn:hover {
+    border-color: var(--social-color);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.social-btn:hover::before {
+    opacity: 1;
+}
+
+.social-btn svg {
+    position: relative;
+    z-index: 1;
+}
+
+/* Footer Sections */
+.footer-section {
+    min-width: 160px;
+}
+
+.footer-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-lg);
+    position: relative;
+    padding-bottom: var(--spacing-sm);
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--color-primary);
+    border-radius: 2px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: var(--spacing-xs);
+}
+
+/* Footer Link Buttons */
+.footer-link-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    padding: 10px 14px;
+    border-radius: var(--radius-md);
+    transition: all 0.3s ease;
+    background: transparent;
+    border: none;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.link-arrow {
+    opacity: 0;
+    transform: translateX(-5px);
+    transition: all 0.3s ease;
+    color: var(--color-primary);
+}
+
+.footer-link-btn:hover {
+    color: var(--color-primary);
+    background: rgba(255, 112, 112, 0.1);
+    padding-left: 18px;
+}
+
+.footer-link-btn:hover .link-arrow {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Contact List */
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* Contact Buttons */
+.contact-btn {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    background: var(--color-bg);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.contact-btn:hover {
+    border-color: var(--color-primary);
+    background: rgba(255, 112, 112, 0.05);
+    transform: translateX(5px);
+}
+
+.contact-btn-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: white;
+}
+
+.email-icon {
+    background: linear-gradient(135deg, #EA4335 0%, #FBBC05 100%);
+}
+
+.phone-icon {
+    background: linear-gradient(135deg, var(--color-success) 0%, #66BB6A 100%);
+}
+
+.address-icon {
+    background: linear-gradient(135deg, #4285F4 0%, #34A853 100%);
+}
+
+.contact-btn-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.contact-btn-label {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.contact-btn-value {
+    color: var(--color-text-primary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+    word-break: break-all;
+    max-width: 100%;
+    display: block;
+}
+
+/* Contact Address (non-clickable) */
+.contact-address {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    background: var(--color-bg);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    transition: all 0.3s ease;
+}
+
+.contact-address:hover {
+    border-color: var(--color-primary);
+}
+
+/* Footer CTA Button */
+.footer-cta-btn {
+    display: block;
+    text-decoration: none;
+    margin-top: var(--spacing-md);
+}
+
+.footer-cta-btn button {
+    background: linear-gradient(135deg, var(--color-primary) 0%, #ff5252 100%);
+    color: white;
+    font-weight: 600;
+    padding: 14px;
+    transition: all 0.3s ease;
+}
+
+.footer-cta-btn button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 112, 112, 0.4);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    background: var(--color-bg);
+    border-top: 1px solid var(--color-border);
+    padding: var(--spacing-md) 0;
+}
+
+.footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.copyright {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+}
+
+/* Legal Buttons */
+.legal-buttons {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.legal-btn {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+    padding: 8px 12px;
+    border-radius: var(--radius-md);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.legal-btn:hover {
+    color: var(--color-primary);
+    background: rgba(255, 112, 112, 0.1);
+}
+
+.divider {
+    color: var(--color-border);
+}
+
+/* Scroll to Top Button */
+.scroll-top-btn {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 112, 112, 0.3);
+}
+
+.scroll-top-btn:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 6px 20px rgba(255, 112, 112, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-brand {
+        max-width: 100%;
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-main {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .footer-brand {
+        grid-column: span 1;
+    }
+
+    .footer-title {
+        margin-bottom: var(--spacing-md);
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .legal-buttons {
+        order: -1;
+    }
+
+    .scroll-top-btn {
+        display: none;
+    }
+
+    .social-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-logo-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo-main {
+        font-size: 1rem;
+    }
+
+    .contact-btn-icon,
+    .address-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .contact-btn-icon svg,
+    .address-icon svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .contact-btn-value {
+        font-size: 0.8rem;
+        word-break: break-all;
+        overflow-wrap: anywhere;
+        hyphens: auto;
+    }
+
+    .social-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+    .social-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .legal-buttons {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+    }
+
+    .divider {
+        display: none;
+    }
+}
+
+/* Focus styles for accessibility */
+.footer-link-btn:focus-visible,
+.social-btn:focus-visible,
+.contact-btn:focus-visible,
+.legal-btn:focus-visible,
+.scroll-top-btn:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+    .footer {
+        background: white;
+        border-top: 1px solid #ccc;
+    }
+
+    .social-buttons,
+    .scroll-top-btn,
+    .footer-cta-btn {
+        display: none;
+    }
+
+    .footer-link-btn,
+    .contact-btn-value {
+        color: #333;
+    }
+}
